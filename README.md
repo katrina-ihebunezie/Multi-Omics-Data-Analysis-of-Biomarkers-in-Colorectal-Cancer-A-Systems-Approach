@@ -1,3 +1,5 @@
+Full write-up and context: [Portfolio](https://katrina-ihebunezie.forkfolio.dev)
+
 # Gene Expression and Dimensionality Reduction in Colorectal Cancer
 
 ## Overview
